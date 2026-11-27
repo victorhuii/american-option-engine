@@ -1,0 +1,32 @@
+{
+  "repo": "american-option-engine",
+  "title": "American Option Engine",
+  "summary": "European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence.",
+  "image": "docs/assets/numerical-study.png",
+  "image_kind": "Generated result figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Original implementation",
+  "evidence": "Independent analytic/binomial references and repeated solver comparisons.",
+  "limitation": "Constant-volatility puts only; no calibrated market quotes, discrete dividends or live pricing service.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Two LCP solvers on the same grid",
+      "Separate algorithmic agreement from pricing-model and discretization questions.",
+      "Neither solver introduces new pricing theory."
+    ],
+    [
+      "Complementarity residual stopping",
+      "Check the actual discrete obstacle conditions, not only iterate movement.",
+      "A tiny residual does not bound PDE or domain error."
+    ],
+    [
+      "Independent references and domain/refinement studies",
+      "Compare algebraic correctness, mesh sensitivity and a separate lattice.",
+      "Greeks and exercise frontiers remain grid-sensitive approximations."
+    ]
+  ]
+}

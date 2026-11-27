@@ -1,7 +1,7 @@
 # American Option Engine
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md)
 <!-- project-navigation:end -->
 
 A C++20 numerical engine for European and American **put** options under a constant-volatility Black–Scholes model. It compares policy iteration and projected SOR for early exercise, measures complementarity residuals, and validates prices/Greeks against independent references.
