@@ -1,0 +1,3 @@
+# Rules
+
+Read PROJECT_SCOPE.md. Keep numerical model assumptions, units and solver/grid errors explicit. Use primary research/math references. No copied upstream implementation, live data or trading claims. Bound grids/iterations/work and reject nonfinite inputs. Stop visibly if algebraic residual tolerance is not reached. Test independently against analytic European and binomial American references, compare both LCP methods, and use sanitizers. Do not equate residual convergence with PDE/discretization accuracy. CLI and evidence first; no frontend required. Lowercase feature commits; push each completed milestone.
