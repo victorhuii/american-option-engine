@@ -38,6 +38,12 @@ See [scope](PROJECT_SCOPE.md), [method](docs/METHOD.md) and the numerical study 
 
 Nine test groups check European values/Greeks against a separate analytic formula, American values against a Python binomial lattice, agreement between both LCP algorithms, grid refinement/domain sensitivity, obstacle and monotonicity/convexity properties, exercise-region Greeks, continuation-region finite differences, and invalid inputs/nonconvergence. The same suite runs with address and undefined-behavior sanitizers.
 
+## Recorded numerical study
+
+In the fixed baseline case, European absolute price error fell from 0.039886 on a 100-grid to 0.000619 on an 800-grid. Both American solvers agreed within 0.000000688 at the finest declared grid. [Full results](docs/RESULTS.md), [raw evidence](docs/evaluation.json), and [website/resume material](docs/PORTFOLIO.md).
+
+![Numerical convergence and frontier](docs/assets/numerical-study.png)
+
 ## Attribution
 
 Original MIT-licensed code; no upstream implementation was copied. The methods are established numerical-finance techniques, not new financial theory.
